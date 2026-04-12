@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import io from "socket.io-client";
 
-const socket = io("https://videochat-1bwe.onrender.com");
+const socket = io("https://videochat-backend-hrbs.onrender.com");
 
 function App() {
   const localVideo = useRef(null);
